@@ -53,7 +53,7 @@ Open macOS System Settings → Privacy & Security → Accessibility and allow Se
 
 Open Apple Mail → Settings → Extensions and enable `SenderAddressGuardMailExtension`.
 
-SenderAddressGuard must remain running in the background while Apple Mail is being used.
+SenderAddressGuard must remain running in the background while Apple Mail is being used. The main window can be closed; a small shield icon in the menu bar indicates that the application is running in the background.
 
 ## Privacy
 
@@ -143,7 +143,7 @@ Nyisd meg a macOS Rendszerbeállítások → Adatvédelem és biztonság → Kis
 
 Nyisd meg az Apple Mail → Beállítások → Bővítmények menüpontot, és engedélyezd a `SenderAddressGuardMailExtension` bővítményt.
 
-Az Apple Mail használata közben a SenderAddressGuard alkalmazásnak futnia kell a háttérben.
+Az Apple Mail használata közben a SenderAddressGuard alkalmazásnak futnia kell a háttérben. A főablak bezárható, a menüsorban egy kis pajzs ikon jelzi, hogy az alkalmazás fut a háttérben.
 
 ## Adatvédelem
 
